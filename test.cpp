@@ -1,5 +1,7 @@
 #include <iostream>
 #include <vector>
+#include <string> // required for std::string and std::getline
+
 
 typedef std::string string_t;
 using numebr_t  = int;
@@ -100,5 +102,22 @@ int main(){
     int correct = 8;
     int questions = 10;
     double score =correct/(double)questions*100;
+
+    //User input
+    //declearation of variables
+    int myage;
+    std::string myname;
+    std::string myfullname;
+    //collection of user input
+    std::cout<<"What is your name: ";
+    std::cin>>myname;
+    std::cout<<"What is your age: ";
+    std::cin>>myage;
+    std::cout<<"Now what is your full name: ";
+    std::getline(std::cin>>std::ws, myfullname);
+    //printing out user input
+    std::cout<<"Your name is "<<myname<<std::endl;
+    std::cout<<"Your age is "<<myage<<std::endl;
+    std::cout<<"Your Full name is "<<myfullname<<std::endl;
     return 0;
 }
